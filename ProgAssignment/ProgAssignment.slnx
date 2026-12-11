@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ProgAssignment/ProgAssignment.csproj" />
+  <Project Path="ProgAssignment.API/ProgAssignment.API.csproj" />
+  <Project Path="ProgAssignment.Tests/ProgAssignment.Tests.csproj" Id="27c5bfc4-4aff-4f59-a8f4-9aab0cfa3fb2" />
+</Solution>

@@ -1,0 +1,25 @@
+name: .NET Unit Tests
+on:
+  push:
+    branches: [ "master" ]
+  pull_request:
+    branches: [ "master" ]
+jobs:
+  test:
+    runs-on: windows-latest
+    steps:
+    - uses: actions/checkout@v3
+    
+    - name: Setup .NET
+      uses: actions/setup-dotnet@v3
+      with:
+        dotnet-version: '10.0.x'
+    
+    - name: Restore dependencies
+      run: dotnet restore ProgAssignment/ProgAssignment.slnx
+    
+    - name: Build
+      run: dotnet build ProgAssignment/ProgAssignment.slnx --no-restore
+    
+    - name: Test
+      run: dotnet test ProgAssignment/ProgAssignment.slnx --no-build --verbosity normal
